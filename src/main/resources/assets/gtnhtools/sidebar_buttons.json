@@ -1,0 +1,8 @@
+{
+	"quest_book": {
+		"group": "serverutilities:info",
+		"icon": "questbook:textures/items/ItemQuestBook.png",
+		"x": 160,
+		"click": "custom:gtnhtools:open_quest_book"
+	}
+}
